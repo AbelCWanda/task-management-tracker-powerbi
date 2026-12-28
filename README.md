@@ -124,23 +124,21 @@ This organization improves maintainability and helps report authors locate reusa
 
 ```text
 task-management-tracker-powerbi/
-├── README.md
-├── LICENSE
 ├── dashboard/
-│   └── Task_Management_Tracker.pbix
-├── data/
-│   └── README.md
+│   └── Task Managent Dash.pbix
+├── dataset/
+│   └── TechCorp_PowerBI_Dataset.xlsx
 ├── docs/
 │   └── project_documentation.md
 └── images/
-    ├── home_taskManaTracker.png
-    ├── task_taskManaTracker.png
-    ├── project_taskManaTracker.png
-    ├── model_view_taskManaTracker.png
-    └── table_view_taskManaTracker.png
+│   ├── home_taskManaTracker.png
+│   ├── task_taskManaTracker.png
+│   ├── project_taskManaTracker.png
+│   ├── model_view_taskManaTracker.png
+│   └── table_view_taskManaTracker.png
+├── README.md
+├── LICENSE
 ```
-
-> **Repository setup:** The structure above is the recommended target layout. Add the `.pbix` file, documentation, and screenshots to the corresponding folders. The image links in this README will render on GitHub after the five screenshots are uploaded to `images/` with the exact filenames shown. Only publish data that is approved for sharing.
 
 ## How to Explore the Report
 
