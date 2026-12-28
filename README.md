@@ -1,6 +1,6 @@
 # Task Management Tracker | Power BI
 
-> An interactive business intelligence solution for tracking tasks, monitoring project delivery, and exploring workforce and resource performance.
+An interactive business intelligence solution for tracking tasks, monitoring project delivery, and exploring workforce and resource performance.
 
 ![Task Management Tracker landing page](images/home_taskManaTracker.png)
 
@@ -52,7 +52,6 @@ The project view supports:
 
 ![Project analytics page](images/project_taskManaTracker.png)
 
-> **Note:** Screenshots illustrate the report design and example values; they are not claims about live organizational performance.
 
 ## Data Architecture
 
@@ -136,14 +135,23 @@ task-management-tracker-powerbi/
 │   ├── project_taskManaTracker.png
 │   ├── model_view_taskManaTracker.png
 │   └── table_view_taskManaTracker.png
+└── icons/
+│   ├── background_color_will_be_#070707_202606040040.png
+│   ├── flag.png
+│   ├── task-actions.png
+│   ├── check.png
+│   ├── arrow (1).png
+│   ├── Team_Work.png
+│   ├── warning (4).png
+│   └── perfomance.png
 ├── README.md
-├── LICENSE
+└── LICENSE
 ```
 
 ## How to Explore the Report
 
 1. Clone or download this repository.
-2. Open `dashboard/Task_Management_Tracker.pbix` in **Power BI Desktop** after the report file has been added.
+2. Open `dashboard/Task Managent Dash.pbix` in **Power BI Desktop** after the report file has been added.
 3. If prompted, update data-source paths or credentials to match your environment.
 4. Navigate between **Home**, **Tasks**, and **Projects**.
 5. Use the filters and search controls to investigate priorities, statuses, hours, and project progress.
@@ -159,18 +167,14 @@ task-management-tracker-powerbi/
 - Resource allocation and employee performance analysis.
 - Executive and operational reporting.
 
-## Future Improvements
 
-- Add a data dictionary and relationship documentation.
-- Publish selected DAX measure definitions and business rules.
-- Document source-system lineage and refresh requirements.
-- Add report usage instructions and accessibility improvements.
 
-## Author
-
+### 🤝 Connect With Me
 **Abel Chimbua Wanda**  
-Data Analytics | Business Intelligence | Microsoft Fabric  
-[GitHub Profile](https://github.com/AbelCWanda)
+Data and Analytics Engineer | Business Intelligence | Microsoft Fabric  
+
+- [LinkedIn](https://www.linkedin.com/in/abel-chimbua-wanda-473922194/)
+- [GitHub](https://github.com/AbelCWanda)
 
 ## License
 
